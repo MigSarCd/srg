@@ -1,0 +1,7 @@
+mdl srg.io;
+default let --m;
+fn main:void(){
+   let name = rdl:str();
+   wrtl("hi, ", name);    
+}
+
